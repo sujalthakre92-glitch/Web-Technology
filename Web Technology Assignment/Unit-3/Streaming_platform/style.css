@@ -1,0 +1,414 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* CSS Variables */
+:root {
+    --primary-color: #e50914;
+    --background-color: #111;
+    --card-color: #222;
+    --text-color: #fff;
+    --secondary-text: #b3b3b3;
+}
+
+/* Navigation Bar */
+.navbar {
+    width: 100%;
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.95);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--primary-color);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-icon {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.profile {
+    width: 35px;
+    height: 35px;
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 120px 7% 80px;
+    background:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.95) 10%,
+            rgba(0, 0, 0, 0.55) 55%,
+            rgba(0, 0, 0, 0.15)
+        ),
+        linear-gradient(
+            to top,
+            #111 0%,
+            transparent 35%
+        ),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.featured-label {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.hero-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #ddd;
+    font-size: 14px;
+}
+
+.rating {
+    color: #46d369;
+    font-weight: bold;
+}
+
+.age {
+    border: 1px solid #aaa;
+    padding: 3px 7px;
+}
+
+.hero-description {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.play-btn {
+    background-color: #fff;
+    color: #111;
+}
+
+.play-btn:hover {
+    background-color: #ccc;
+}
+
+.info-btn {
+    background-color: rgba(100, 100, 100, 0.8);
+    color: #fff;
+}
+
+.info-btn:hover {
+    background-color: rgba(100, 100, 100, 0.5);
+}
+
+/* Main Content */
+.content {
+    padding: 20px 5% 40px;
+}
+
+.movie-section {
+    margin-bottom: 45px;
+    scroll-margin-top: 90px;
+}
+
+.movie-section h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+/* Movie Row */
+.movie-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* Movie Cards */
+.movie-card {
+    background-color: var(--card-color);
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+}
+
+.movie-details {
+    padding: 12px;
+}
+
+.movie-details h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.movie-details p {
+    color: var(--secondary-text);
+    font-size: 12px;
+}
+
+/* About Section */
+.about {
+    background-color: #181818;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--secondary-text);
+    line-height: 1.7;
+}
+
+/* Footer */
+footer {
+    padding: 35px 8%;
+    background-color: #080808;
+    color: var(--secondary-text);
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: var(--secondary-text);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 1024px) {
+    .movie-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 767px) {
+    .navbar {
+        height: auto;
+        min-height: 65px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+        padding: 5px 0;
+    }
+
+    .navbar nav a {
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 580px;
+        padding: 170px 6% 70px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .movie-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .movie-card img {
+        height: 150px;
+    }
+
+    .movie-section h2 {
+        font-size: 20px;
+    }
+}
+
+/* Small Mobile Responsive Design */
+@media (max-width: 480px) {
+    .nav-right {
+        gap: 10px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-info {
+        flex-wrap: wrap;
+        gap: 9px;
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .btn {
+        padding: 11px 17px;
+        font-size: 13px;
+    }
+
+    .movie-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .movie-card img {
+        height: 125px;
+    }
+
+    .movie-details {
+        padding: 9px;
+    }
+
+    .movie-details h3 {
+        font-size: 13px;
+    }
+
+    .movie-details p {
+        font-size: 11px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}

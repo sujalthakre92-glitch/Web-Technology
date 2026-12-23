@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenfield Institute of Technology</title>
+</head>
+<body>
+  <header id="home">
+    <h1>Rungta International Skills University</h1>
+    <p><em>Empowering students through innovation and practical skills.</em></p>
+    <nav aria-label="Main Navigation">
+      <a href="#home">Home</a> |
+      <a href="#courses">Courses</a> |
+      <a href="#faculty">Faculty</a> |
+      <a href="#gallery">Gallery</a> |
+      <a href="#register">Registration</a> |
+      <a href="#media">Campus Video</a>
+    </nav>
+  </header>
+
+  <hr />
+
+  <main>
+    <!-- Courses Section (Lists) -->
+    <section id="courses">
+      <h2>Courses Offered</h2>
+      <h3>Undergraduate Programs</h3>
+      <ul>
+        <li>B.Tech in Computer Science &amp; Engineering</li>
+        <li>B.Tech in Artificial Intelligence &amp; Machine Learning</li>
+        <li>B.Tech in Electronics &amp; Communication Engineering</li>
+      </ul>
+      <h3>Admission Steps</h3>
+      <ol>
+        <li>Submit the online registration form below.</li>
+        <li>Appear for document verification.</li>
+        <li>Confirm seat allotment and pay the semester fee.</li>
+      </ol>
+    </section>
+
+    <hr />
+
+    <!-- Faculty Table -->
+    <section id="faculty">
+      <h2>Faculty Information</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Department Faculty Directory</caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dr. Ananya Verma</td>
+            <td>Computer Science</td>
+            <td>Professor &amp; HOD</td>
+            <td><a href="mailto:ananya.verma@risu.edu">ananya.verma@risu.edu</a></td>
+          </tr>
+          <tr>
+            <td>Prof. Rohan Kulkarni</td>
+            <td>AI &amp; ML</td>
+            <td>Assistant Professor</td>
+            <td><a href="mailto:rohan.k@rungta.edu">rohan.k@rungta.edu</a></td>
+          </tr>
+          <tr>
+            <td>Dr. Meera Nair</td>
+            <td>Electronics</td>
+            <td>Associate Professor</td>
+            <td><a href="mailto:meera.nair@rungta.edu">meera.nair@rungta.edu</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- Image Gallery -->
+    <section id="gallery">
+      <h2>Campus Gallery</h2>
+      <figure>
+        <img src="https://rungta.ac.in/wp-content/uploads/2026/02/Campus-Image-HD-1.webp" alt="Main Academic Block" width="320" height="180" />
+        <figcaption>Main Academic Block</figcaption>
+      </figure>
+      <figure>
+        <img src="https://rungta.ac.in/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-19-at-7.09.17-PM-1.webp" alt="Computer Science Lab" width="320" height="180" />
+        <figcaption>Computer Science &amp; AI Lab</figcaption>
+      </figure>
+      <figure>
+        <img src="https://rungta.ac.in/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-20-at-10.32.48-AM-1.webp" alt="Central Library" width="320" height="180" />
+        <figcaption>Central Library</figcaption>
+      </figure>
+    </section>
+
+    <hr />
+
+    <!-- Student Registration Form -->
+    <section id="register">
+      <h2>Student Registration Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal &amp; Academic Details</legend>
+
+          <p>
+            <label for="fullname">Full Name:</label><br />
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br />
+            <input type="email" id="email" name="email" placeholder="student@example.com" required />
+          </p>
+
+          <p>
+            <label for="dob">Date of Birth:</label><br />
+            <input type="date" id="dob" name="dob" required />
+          </p>
+
+          <p>
+            Gender:<br />
+            <input type="radio" id="male" name="gender" value="male" required />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+          </p>
+
+          <p>
+            <label for="course">Select Course:</label><br />
+            <select id="course" name="course" required>
+              <option value="">-- Choose a Program --</option>
+              <option value="cse">B.Tech CSE</option>
+              <option value="aiml">B.Tech AI &amp; ML</option>
+              <option value="ece">B.Tech ECE</option>
+            </select>
+          </p>
+
+          <p>
+            Interests:<br />
+            <input type="checkbox" id="coding" name="interests" value="coding" />
+            <label for="coding">Coding Club</label>
+            <input type="checkbox" id="robotics" name="interests" value="robotics" />
+            <label for="robotics">Robotics</label>
+            <input type="checkbox" id="sports" name="interests" value="sports" />
+            <label for="sports">Sports</label>
+          </p>
+
+          <p>
+            <label for="address">Address:</label><br />
+            <textarea id="address" name="address" rows="3" cols="40" placeholder="Enter your address"></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Clear Form</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <hr />
+
+    <!-- Multimedia -->
+    <section id="media">
+      <h2>Campus Introduction Video</h2>
+      <video width="400" controls poster="https://placehold.co/400x225?text=Campus+Tour+Preview">
+        <source src="(https://www.youtube.com/embed/CIVgMol63rE)" type="video/mp4" />
+        Your browser does not support the HTML5 video tag.
+      </video>
+      <p><small>Place a local <code>campus-tour.mp4</code> file in the same folder to play the video.</small></p>
+    </section>
+  </main>
+
+  <hr />
+
+  <footer>
+    <p>&copy; 2026 Rungta International Skills University. All rights reserved.</p>
+    <p><a href="#home">Back to Top</a></p>
+  </footer>
+</body>
+</html>
